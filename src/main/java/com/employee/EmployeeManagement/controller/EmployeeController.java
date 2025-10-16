@@ -2,7 +2,6 @@ package com.employee.EmployeeManagement.controller;
 
 import com.employee.EmployeeManagement.model.Employee;
 import com.employee.EmployeeManagement.response.ApiResponse;
-import com.employee.EmployeeManagement.service.EmployeeService;
 import com.employee.EmployeeManagement.repository.EmployeeRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
